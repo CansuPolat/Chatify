@@ -1,0 +1,10 @@
+build/
+.dart_tool/
+.packages
+.flutter-plugins
+.idea/
+.android/
+.ios/
+macos/
+windows/
+linux/
